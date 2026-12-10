@@ -3,8 +3,8 @@
     {
       "mode": 420,
       "path": "README.md",
-      "sha256": "dae90c91525078b3aa0e37cdd4ef72b787bfca7b6b371851c84aaea611786cdf",
-      "size": 507
+      "sha256": "b8547c3a437fe91c5487a62ca3accb5635e33e956252ef590c7d4f6663df7e29",
+      "size": 635
     },
     {
       "mode": 420,
@@ -256,8 +256,8 @@
       },
       {
         "path": "teaching/config.yml",
-        "sha256": "fce77be6633b3dc0f051887d8b276cb2027139b6351adaa101faa45bd8bd3071",
-        "size": 720
+        "sha256": "cd8c53b4ad6a9e4e946e88da8718255b52de0e777865d4a5e3a9a1183d7aadb2",
+        "size": 702
       },
       {
         "path": "teaching/exercises.yml",

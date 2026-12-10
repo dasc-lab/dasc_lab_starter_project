@@ -1,10 +1,11 @@
 # DASC Lab Starter Project
 
-See the [Project Instructions](https://marshallvielmetti.github.io/dasc_lab_starter_project/latest/) to get started!
-
 Welcome to the DASC lab starter project.
 
 This series of small projects is intended to act as a primer to the concepts we use all the time in the lab!
+
+Please visit the GitHub pages site to get started:
+[GitHub Pages](https://dasc-lab.github.io/dasc_lab_starter_project/latest/)
 
 You will start by implementing various dynamics models which we use frequently, including Unicycle, Double-Integrator, Dubins, and Quadrotor.
 
