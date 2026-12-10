@@ -1,0 +1,12 @@
+{
+  "artifact_id": "ae5318c5a49f3643a04834b17ede13f5d72389f8ca9057caad703eae28000f51",
+  "branch": "main",
+  "documentation_id": "fedb679e5b5b0be8ce0d149932a86e9217d21c8828321ea21ede43b56a14e924",
+  "documentation_url": "https://dasc-lab.github.io/dasc_lab_starter_project/releases/v0.1.5/",
+  "generator_version": "0.1.0",
+  "release_id": "v0.1.5",
+  "schema_version": 1,
+  "source_commit": "27f90c752f371c298a362553c375ffff3466cc58",
+  "stage": "documentation",
+  "starter_repository": "dasc-lab/dasc_lab_starter_project"
+}

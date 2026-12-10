@@ -20,3 +20,50 @@
 .md-typeset details {
   border-radius: 0.35rem;
 }
+
+/*
+ * Use a supported note admonition and mark the statement's name for emphasis.
+ *
+ *     !!! note "Theorem **Stability**{.math-statement-name}"
+ */
+.md-typeset .admonition.note:has(> .admonition-title > .math-statement-name),
+.md-typeset .admonition.definition,
+.md-typeset .admonition.lemma,
+.md-typeset .admonition.proposition,
+.md-typeset .admonition.theorem,
+.md-typeset .admonition.claim,
+.md-typeset .admonition.proof {
+  border-left-color: var(--md-primary-fg-color--light);
+}
+
+.md-typeset .admonition-title:has(> .math-statement-name),
+.md-typeset .admonition.definition > .admonition-title,
+.md-typeset .admonition.lemma > .admonition-title,
+.md-typeset .admonition.proposition > .admonition-title,
+.md-typeset .admonition.theorem > .admonition-title,
+.md-typeset .admonition.claim > .admonition-title,
+.md-typeset .admonition.proof > .admonition-title,
+.md-typeset details.definition > summary,
+.md-typeset details.lemma > summary,
+.md-typeset details.proposition > summary,
+.md-typeset details.theorem > summary,
+.md-typeset details.claim > summary,
+.md-typeset details.proof > summary {
+  font-weight: 400;
+}
+
+.md-typeset .admonition-title > .math-statement-name,
+.md-typeset .admonition.definition > .admonition-title strong,
+.md-typeset .admonition.lemma > .admonition-title strong,
+.md-typeset .admonition.proposition > .admonition-title strong,
+.md-typeset .admonition.theorem > .admonition-title strong,
+.md-typeset .admonition.claim > .admonition-title strong,
+.md-typeset .admonition.proof > .admonition-title strong,
+.md-typeset details.definition > summary strong,
+.md-typeset details.lemma > summary strong,
+.md-typeset details.proposition > summary strong,
+.md-typeset details.theorem > summary strong,
+.md-typeset details.claim > summary strong,
+.md-typeset details.proof > summary strong {
+  font-weight: 700;
+}

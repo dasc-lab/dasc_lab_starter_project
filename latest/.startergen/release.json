@@ -1,12 +1,12 @@
 {
-  "artifact_id": "25ae71dea01e2667b810e3bc78de512fd3cace09ff1f373a3ddf76517087e4f7",
+  "artifact_id": "ae5318c5a49f3643a04834b17ede13f5d72389f8ca9057caad703eae28000f51",
   "branch": "main",
-  "documentation_id": "a6d6271e4230f8fdf3505a2e5e6fcaf602627c3383160a21f2a4330f061440c9",
-  "documentation_url": "https://marshallvielmetti.github.io/dasc_lab_starter_project/releases/v0.1.4/",
+  "documentation_id": "fedb679e5b5b0be8ce0d149932a86e9217d21c8828321ea21ede43b56a14e924",
+  "documentation_url": "https://dasc-lab.github.io/dasc_lab_starter_project/releases/v0.1.5/",
   "generator_version": "0.1.0",
-  "release_id": "v0.1.4",
+  "release_id": "v0.1.5",
   "schema_version": 1,
-  "source_commit": "2e62389b46dbfe66a601f57887caf3130108c36b",
+  "source_commit": "27f90c752f371c298a362553c375ffff3466cc58",
   "stage": "documentation",
-  "starter_repository": "MarshallVielmetti/dasc_lab_starter_project"
+  "starter_repository": "dasc-lab/dasc_lab_starter_project"
 }
